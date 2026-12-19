@@ -2598,7 +2598,7 @@ export default function SmartProductManager() {
               aria-label="Smart PM home"
             >
               <AppLogo />
-              <span className="truncate text-sm font-bold">Smart PM</span>
+              <span className="truncate text-sm font-bold">Smart Product Manager</span>
             </button>
           )}
           <button
@@ -2657,7 +2657,7 @@ export default function SmartProductManager() {
             }}
           >
             <User size={18} className="flex-shrink-0" />
-            <PanelLeft size={18} aria-hidden="true" />
+            {!sidebarCollapsed && <span>Account</span>}
           </button>
         </div>
       </aside>
